@@ -1,0 +1,19 @@
+# Environment
+.env
+.env.local
+.env*.local
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (si aplica)
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp

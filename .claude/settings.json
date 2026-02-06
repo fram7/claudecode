@@ -1,0 +1,73 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(rm *)",
+      "Bash(del *)",
+      "Bash(curl:*)",
+      "Bash(mv *)",
+      "Edit(./**/*.config)",
+      "Edit(./**/*.conf)",
+      "Edit(./**/*.yaml)",
+      "Edit(./**/*.yml)",
+      "Edit(./**/*.json)",
+      "Edit(./config/**)",
+      "Edit(~/.ssh/config)"
+    ],
+    "defaultMode": "plan"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": ".claude/statusline-command.sh"
+  },
+  "enabledPlugins": {
+    "typescript-lsp@claude-plugins-official": true
+  },
+  "language": "Español",
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "Mirá ve, estoy pensando",
+      "Cali es Cali, lo demás es loma",
+      "Revisando el backlog de la vida",
+      "Ois, ya casi",
+      "Azotando baldosa",
+      "Buscando el champús con harto hielo",
+      "Calentando más que la Pasoancho",
+      "¡Vení, mirá!",
+      "Esperando el MIO que nunca llegó",
+      "Más demorado que pidiendo una lulada",
+      "Haciendo el mandado, no me acose",
+      "¿Un aborrajado o qué?",
+      "Quedate quieto, ¡mirá!",
+      "Más caliente que el sol de Pance",
+      "Buscando en Stack Overflow",
+      "Peleando con el YAML",
+      "Cerrando pestañas de Chrome",
+      "Ignorando los warnings como un pro",
+      "Centrando un div (esto va para largo)",
+      "Funciona en mi máquina, ois",
+      "Commit \"arreglos varios\" en proceso",
+      "Buscando el punto y coma perdido",
+      "Desplegando un viernes a las 5 PM",
+      "Convenciendo al cliente de que es una \"feature\"",
+      "Entrenando al modelo con puro chisme",
+      "Haciendo un rebase de mi existencia",
+      "Tratando de entender mi código de ayer",
+      "Borrando node_modules",
+      "Reiniciando a ver si se arregla",
+      "Git push --force y que Dios nos ampare",
+      "Convenciendo al modelo de que no invente librerías",
+      "Gastando tokens como si fuera plata del Monopoly",
+      "Quemando GPUs para centrar un botón",
+      "Optimizando tokens para que alcance para el almuerzo",
+      "Yo no programo, yo solo acepto sugerencias",
+      "Copy-pasting de Claude a la terminal sin miedo al éxito",
+      "Haciendo un merge de un código que ni yo ni la IA entendemos",
+      "Esperando a que la IA me quite el trabajo",
+      "Culpando al modelo de los bugs que yo mismo cometí",
+      "Orquestando agentes que se pelean entre ellos",
+      "Viendo cómo la IA resuelve en 2 segundos lo que yo no pude en 3 días",
+      "Enfriando el servidor con la brisita del río Cali"
+    ]
+  }
+}
