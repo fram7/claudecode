@@ -55,18 +55,18 @@ Basado en el workshop de Claude Code:
 
 ## 📚 Comandos Útiles
 
-| Comando | Descripción |
-|---------|-------------|
-| `/init` | Genera CLAUDE.md inicial |
-| `Shift + Tab` | Alterna Plan Mode |
-| `Escape` | Detiene respuesta actual |
-| `#` | Agrega memoria rápida |
-| `Double Escape` | Rewind |
-| `Ctrl+V` | Pegar imágenes |
-| `/compact` | Compacta contexto |
-| `/clear` | Limpia conversación |
-| `/model` | Ver/cambiar modelo |
-| `/cost` | Ver costos de sesión |
+| Comando         | Descripción              |
+| --------------- | ------------------------ |
+| `/init`         | Genera CLAUDE.md inicial |
+| `Shift + Tab`   | Alterna Plan Mode        |
+| `Escape`        | Detiene respuesta actual |
+| `#`             | Agrega memoria rápida    |
+| `Double Escape` | Rewind                   |
+| `Ctrl+V`        | Pegar imágenes           |
+| `/compact`      | Compacta contexto        |
+| `/clear`        | Limpia conversación      |
+| `/model`        | Ver/cambiar modelo       |
+| `/cost`         | Ver costos de sesión     |
 
 ## 🔒 Seguridad
 
@@ -98,6 +98,18 @@ git worktree remove ../feature-name
 - [Workshop Notes](workshop.md) - Notas del workshop original
 - [CLAUDE.md](CLAUDE.md) - Instrucciones para Claude
 
+## 🖥️ Setup de Terminal Recomendado
+
+Para trabajar cómodamente con Claude Code, recomendamos tener varias terminales:
+
+- **Terminal 1:** Claude Code corriendo
+- **Terminal 2:** Para comandos manuales (git, npm, etc.)
+
+**Opciones:**
+
+- **VS Code:** Usa [tmux](https://github.com/tmux/tmux) para dividir el terminal integrado
+- **[Ghostty](https://ghostty.org/):** Usa pestañas nativas (`Cmd+T`)
+
 ## ⚙️ Configuración Global (~/.claude)
 
 El repo incluye un ejemplo de `settings.json` que puedes copiar a `~/.claude/` con:
@@ -123,4 +135,4 @@ Otros: Vercel, Shadcn, Supabase
 
 ---
 
-*Creado con las buenas prácticas aprendidas usando Claude Code* 🤖
+_Creado con las buenas prácticas aprendidas usando Claude Code_ 🤖
